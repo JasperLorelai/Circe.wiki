@@ -119,7 +119,7 @@ These are mostly meant for utility, like converting one type to another so that 
 | `round(<number>): <number>` | Rounds any number to a round number. |
 | `toArray(<expression>): <array>` | This returns a singleton array of the passed argument. This means the array returned will contain that single passed element. This is intended for util. |
 | `toNumber(<string>): <number>` | This will attempt to convert a string to a number. |
-| `toString(<number>): <string>` | This will convert a number to a string. |
+| `toString(<number>, <number>): <string>` | This will convert a number to a string. The second number is the radix. Set to 10 for the decimal system. |
 </details>
 
 
@@ -150,11 +150,13 @@ Merged functions are functions which accept both array or string-type expression
 | `endsWith(<string>, <string>): <string>` | Check if the string ends with the second passed argument. The returned string value is either `true` or `false`. |
 | `lowercase(<string>): <string>` | Transforms the whole string to lowercase. |
 | `match(<string>, <string>): <array>` | The second passed argument can follow the RegExp format. |
+| `padStart(<string>, <minLength: number>, <pad: string>): <string>` | Takes text in the first argument, and as long as it is shorter than the min length in the second argument, it adds text from the third argument to the start. |
+| `padEnd(<string>, <minLength: number>, <pad: string>): <string>` | Takes text in the first argument, and as long as it is shorter than the min length in the second argument, it adds text from the third argument to the end. |
 | `repeat(<string>, <number>): <string>` | The returned value is the string repeated as many times as the second argument denotes, without spacers. |
 | `replaceAll(<string>, <string>, <string>): <string>` | The second passed argument can follow the RegExp format. The third argument is the string the match is replaced with. |
 | `replaceFirst(<string>, <string>, <string>): <>` | The second passed argument can follow the RegExp format. The third argument is the string the match is replaced with. |
 | `reverseString(<string>): <string>` | Reverses the order of characters. |
-| `split(<string>, <string>, <limit>): <array>` | Returns an array of strings which are bits of the first argument split by the second, which supports the RegExp format. An empty string will result in the string being split at the position of every character. The third argument defines the limit for the number of splits done - set to 0 to not limit. |
+| `split(<string>, <string>, <limit>): <array>` | Returns an array of strings which are bits of the first argument split by the second, which supports the RegExp format. An empty string will result in the string being split at the position of every character. The third argument defines the limit for the number of splits done - set to 0 not to limit. |
 | `startsWith(<string>, <string>): <string>` | Check if the string starts with the second passed argument. The returned string value is either `true` or `false`. |
 | `substring(<string>, <number>, <number>): <string>` | Cuts the string by the start and end indexes, and returns the cut string. |
 | `trim(<string>): <string>` | Removes whitespace (spaces) from start and end of the string. |
