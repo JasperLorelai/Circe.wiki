@@ -1,15 +1,15 @@
 # Contents:
 Table of contents:
-* [General Information](#General-Information)
-* [Feedback](#Feedback)
-* [Placeholder](#Placeholder)
-* [Debugging](#Debugging)
-* [Expression](#Expression)
-    * [Number](#Number)
-    * [String](#String)
-    * [Function](#Function)
-    * [Array](#Array)
-* [Variable](#Variable)
+* [General Information](#general-information)
+* [Feedback](#feedback)
+* [Placeholder](#placeholder)
+* [Debugging](#debugging)
+* [Expression](#expression)
+    * [Number](#number)
+    * [String](#string)
+    * [Function](#function)
+    * [Array](#array)
+* [Variable](#variable)
 
 
 
@@ -54,10 +54,10 @@ debug;
 ```
 
 Here's a list of common error messages and what they might mean:
-* "Unknown token: <x>" - The character or word used is not part of the language.
+* "Unknown token: \<x\>" - The character or word used is not part of the language.
 * "Invalid variable reference/declaration." - Somewhere you used the character `$`, but didn't follow up with a variable name. Variable names can't start with numbers, which might be the reason for this error.
-* "Invalid variable reference: $<name>" - The variable does not exist.
-* "Invalid variable declaration: <name>" - After the variable symbol, name, equals sign, then expression, the following symbol should be a common-comma (`;`).
+* "Invalid variable reference: $\<name\>" - The variable does not exist.
+* "Invalid variable declaration: \<name\>" - After the variable symbol, name, equals sign, then expression, the following symbol should be a common-comma (`;`).
 
 
 ***
@@ -106,8 +106,8 @@ Here the `function` refers to a function name, the parentheses `()` list argumen
 
 If the `size` function description is `size(<string or array>): <number>`, then when we call `size("test")` we know to expect the result `4`.
 
-<details>
-<summary><b>Click here to view the list of available functions.</b></summary>
+\<details>
+\<summary>\<b>Click here to view the list of available functions.\</b>\</summary>
 
 ### Special:
 <details>
@@ -115,7 +115,7 @@ If the `size` function description is `size(<string or array>): <number>`, then 
 These are mostly meant for utility, like converting one type to another so that it can be used in other functions and such.
 | **Function** | **Description** |
 | ------------ | --------------- |
-| `calc(<string>): <number>` | Expressions in this expansion don't support math, but you can write a math expression in the string parameter of this function, and it will be resolved into a number. The evaluator for this is [exp4j](https://www.objecthunter.net/exp4j/#Built-in_functions). Variables can be referenced in this, but without the use of the `$` prefix (`$index = 1; calc("index + 1")`). |
+| `calc(<string>): <number>` | Expressions in this expansion don't support math, but you can write a math expression in the string parameter of this function, and it will be resolved into a number. The evaluator for this is [exp4j](https://www.objecthunter.net/exp4j/#Built-in_functions). Variables can be referenced in this but without the use of the `$` prefix (`$index = 1; calc("index + 1")`). |
 | `round(<number>): <number>` | Rounds any number to a round number. |
 | `toArray(<expression>): <array>` | This returns a singleton array of the passed argument. This means the array returned will contain that single passed element. This is intended for util. |
 | `toNumber(<string>): <number>` | This will attempt to convert a string to a number. |
@@ -159,7 +159,7 @@ Merged functions are functions which accept both array or string-type expression
 | `split(<string>, <string>, <limit>): <array>` | Returns an array of strings which are bits of the first argument split by the second, which supports the RegExp format. An empty string will result in the string being split at the position of every character. The third argument defines the limit for the number of splits done - set to 0 not to limit. |
 | `startsWith(<string>, <string>): <string>` | Check if the string starts with the second passed argument. The returned string value is either `true` or `false`. |
 | `substring(<string>, <number>, <number>): <string>` | Cuts the string by the start and end indexes, and returns the cut string. |
-| `trim(<string>): <string>` | Removes whitespace (spaces) from start and end of the string. |
+| `trim(<string>): <string>` | Removes whitespace (spaces) from the start and end of the string. |
 | `unicode(<number>): <string>` | Returns the character the passed UTF-16 code unit argument represents. |
 | `uppercase(<string>): <string>` | Transforms the whole string to lowercase. |
 </details>
@@ -202,7 +202,7 @@ A variable can either be defined to be set to a value, or to reference a value a
 ```
 $name = <expression>;
 ```
-* To reference a variable, you can reference it wherever an [Expression](#Expression) is expected. The variable must match the expected Expression type. Reference it with `$name`. You can also reference it in the `calc` function string parameter, but don't use the `$` character at the start.
+* To reference a variable, you can reference it wherever an [Expression](#Expression) is expected. The variable must match the expected Expression type. Reference it with `$name`. You can also reference it in the `calc` function string parameter but don't use the `$` character at the start.
 
 A variable can be stored before any Expression is expected. You can chain variable declarations leading up to a final expression which will be returned as the placeholder value.
 ```
