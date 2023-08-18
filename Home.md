@@ -106,8 +106,8 @@ Here the `function` refers to a function name, the parentheses `()` list argumen
 
 If the `size` function description is `size(<string or array>): <number>`, then when we call `size("test")` we know to expect the result `4`.
 
-\<details>
-\<summary>\<b>Click here to view the list of available functions.\</b>\</summary>
+<details>
+<summary><b>Click here to view the list of available functions.</b></summary>
 
 ### Special:
 <details>
